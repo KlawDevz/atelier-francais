@@ -1,0 +1,41 @@
+{
+  "categories": [
+    {
+      "id": "animals",
+      "title": "Les Animaux",
+      "icon": "🦁",
+      "color": "bg-orange-100 border-orange-200 text-orange-700",
+      "words": [
+        { "id": "chat", "fr": "le chat", "en": "the cat", "image": "🐱", "soundText": "le chat" },
+        { "id": "chien", "fr": "le chien", "en": "the dog", "image": "🐶", "soundText": "le chien" },
+        { "id": "oiseau", "fr": "l'oiseau", "en": "the bird", "image": "🐦", "soundText": "loizo" },
+        { "id": "cheval", "fr": "le cheval", "en": "the horse", "image": "🐴", "soundText": "le cheval" },
+        { "id": "poisson", "fr": "le poisson", "en": "the fish", "image": "🐟", "soundText": "le poisson" }
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "Les Couleurs",
+      "icon": "🎨",
+      "color": "bg-blue-100 border-blue-200 text-blue-700",
+      "words": [
+        { "id": "rouge", "fr": "rouge", "en": "red", "image": "🔴", "soundText": "rouge" },
+        { "id": "bleu", "fr": "bleu", "en": "blue", "image": "🔵", "soundText": "bleu" },
+        { "id": "jaune", "fr": "jaune", "en": "yellow", "image": "🟡", "soundText": "jaune" },
+        { "id": "vert", "fr": "vert", "en": "green", "image": "🟢", "soundText": "vert" }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "La Nourriture",
+      "icon": "🍎",
+      "color": "bg-green-100 border-green-200 text-green-700",
+      "words": [
+        { "id": "pomme", "fr": "la pomme", "en": "the apple", "image": "🍎", "soundText": "la pomme" },
+        { "id": "pain", "fr": "le pain", "en": "the bread", "image": "🥖", "soundText": "le pain" },
+        { "id": "eau", "fr": "l'eau", "en": "the water", "image": "💧", "soundText": "lo" },
+        { "id": "lait", "fr": "le lait", "en": "the milk", "image": "🥛", "soundText": "le lait" }
+      ]
+    }
+  ]
+}
